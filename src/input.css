@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+.h1 {
+    text-align: center
+}
+
+.body {
+    @apply bg-amber-50 text-3xl text-center shadow-md;
+}
+
+.container {
+    @apply bg-red-100 shadow-md rounded-lg tracking-wide p-4;
+}
+
+.Products1 {
+    @apply pl-4;
+}
+
+.Products2 {
+    @apply text-2xl font-semibold mb-4
+}
+
+.product-font {
+    @apply font-medium
+}
+
+.Multi-button {
+  @apply mt-2 bg-blue-600 text-white px-3 py-1 rounded shadow-md
+}
+
+.products-cart {
+    @apply flex flex-col md:flex-row gap-6 items-start justify-center;
+}
+
+.product-grid {
+    @apply grid grid-cols-2 md:grid-cols-3 gap-4;
+}
+
+.product-card {
+    @apply bg-white p-3 rounded shadow text-left;
+}
+
+.product-graph {
+    @apply text-sm text-gray-600
+}
+
+.cart {
+    @apply w-full md:w-1/3 bg-white shadow rounded p-4;
+}
+.cart-title {
+    @apply text-2xl font-semibold mb-4;
+}
+
+.cart-items {
+    @apply space-y-3;
+}
+
+.empty-cart {
+    @apply text-sm text-gray-700;
+}
