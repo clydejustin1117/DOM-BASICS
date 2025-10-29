@@ -52,7 +52,7 @@
 }
 
 .cart-items {
-    @apply space-y-3;
+    @apply space-y-3 backg;
 }
 
 .empty-cart {
